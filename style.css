@@ -159,6 +159,7 @@ footer a:hover{color:var(--lem)}
 @keyframes wi{from{opacity:0;transform:translateY(.5em)}}
 .band{padding:70px 0}
 .band .hint{margin-bottom:24px}
-.split{align-items:center}
-.split .tall{aspect-ratio:4/5;max-height:560px;width:100%}
-.split .ph img{object-position:center 20%}
+.split{align-items:center !important}
+.split > .ph.tall{aspect-ratio:auto !important;height:480px !important;min-height:0 !important;width:100% !important}
+.split > .ph.tall img{object-position:center 20% !important}
+@media(max-width:820px){.split > .ph.tall{height:420px !important}}
