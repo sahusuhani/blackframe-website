@@ -64,3 +64,9 @@ document.querySelectorAll('.qt').forEach(q=>{
  q.onclick=next;
  q.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();next()}};
 });
+// play reels only while visible
+const vio=new IntersectionObserver(es=>es.forEach(e=>{
+ const v=e.target;
+ if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}
+}),{threshold:.25});
+document.querySelectorAll('video').forEach(v=>vio.observe(v));
